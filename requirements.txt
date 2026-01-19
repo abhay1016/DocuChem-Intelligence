@@ -1,0 +1,14 @@
+paddleocr==2.7.0.3
+paddlepaddle>=2.5.0
+pdf2image==1.17.0
+opencv-python==4.6.0.66
+pillow==10.3.0
+beautifulsoup4==4.12.3
+pandas==2.2.2
+numpy==1.26.4
+lxml==5.2.1
+
+# LayoutLMv3 - Document Understanding and Semantic Analysis
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
